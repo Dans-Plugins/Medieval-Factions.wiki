@@ -9,6 +9,6 @@ Allows the sender to promote a player in their faction to the officer position i
 * /medievalfactions promote
 * /factions promote
 
-Permissions
+## Permissions
 * mf.promote
 * mf.default
