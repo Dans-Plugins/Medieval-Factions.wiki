@@ -9,6 +9,6 @@ Allows the sender to attempt to start an alliance between their faction and anot
 * /medievalfactions ally
 * /factions ally
 
-Permissions
+## Permissions
 * mf.ally
 * mf.default
