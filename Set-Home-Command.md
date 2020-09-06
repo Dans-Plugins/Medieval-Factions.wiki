@@ -13,6 +13,6 @@ Allows the sender to set their home location.
 * /medievalfactions sh
 * /factions sh
 
-Permissions
+## Permissions
 * mf.sethome
 * mf.default
