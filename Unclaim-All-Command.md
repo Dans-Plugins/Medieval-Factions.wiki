@@ -12,6 +12,6 @@ Allows the sender to unclaim all chunks of land for their faction if they are th
 * /medievalfactions ua
 * /factions ua
 
-Permissions
+## Permissions
 * mf.unclaimall
 * mf.default
