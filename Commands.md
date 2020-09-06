@@ -3,7 +3,7 @@ What follows is a list of commands provided by Medieval Factions, in the order p
 ***
 
 **Commands**
-* /mf help #
+* [/mf help #](https://github.com/DansPlugins/Medieval-Factions/wiki/Help-Command)
 * /mf list
 * /mf info
 * /mf members
