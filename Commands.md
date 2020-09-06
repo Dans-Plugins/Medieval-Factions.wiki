@@ -1,4 +1,4 @@
-What follows is a list of commands provided by Medieval Factions, in the order presented in the output of the /mf help command. Each will link to a page about the command, so click on it if you're interested in learning more.
+What follows is a list of commands provided by Medieval Factions, in the order presented in the output of the /mf help command. 
 
 ***
 
