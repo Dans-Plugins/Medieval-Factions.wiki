@@ -1,0 +1,7 @@
+## Description
+Shows a list of factions, including their power, members and land claims.
+
+## Aliases
+* /f list
+* /medievalfactions list
+* /factions list
