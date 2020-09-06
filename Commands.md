@@ -4,8 +4,8 @@ What follows is a list of commands provided by Medieval Factions, in the order p
 
 **Commands**
 * [/mf help #](https://github.com/DansPlugins/Medieval-Factions/wiki/Help-Command)
-* /mf list
-* /mf info
+* [/mf list](https://github.com/DansPlugins/Medieval-Factions/wiki/List-Command)
+* [/mf info](https://github.com/DansPlugins/Medieval-Factions/wiki/Info-Command)
 * /mf members
 * /mf join
 * /mf leave
