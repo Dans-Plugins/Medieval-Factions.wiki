@@ -5,3 +5,7 @@ Shows a list of helpful commands commands provided by the plugin.
 * /f help
 * /medievalfactions help
 * /factions help
+
+## Permissions
+* mf.help
+* mf.default
