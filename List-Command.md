@@ -2,7 +2,7 @@
 Shows a list of factions, including their power, members and land claims.
 
 ## Usages
-/mf list
+* /mf list
 
 ## Aliases
 * /f list
