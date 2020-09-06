@@ -5,3 +5,5 @@
 - [Guide](https://github.com/DansPlugins/Medieval-Factions/wiki/Guide)
 - [Commands](https://github.com/DansPlugins/Medieval-Factions/wiki/Commands)
 - [Known Bugs](https://github.com/DansPlugins/Medieval-Factions/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
+- [Planned Features](https://github.com/DansPlugins/Medieval-Factions/issues?q=is%3Aopen+is%3Aissue+label%3AEpic)
+- [Planned Improvements](https://github.com/DansPlugins/Medieval-Factions/issues?q=is%3Aopen+is%3Aissue+label%3Aimprovement)
