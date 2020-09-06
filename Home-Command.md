@@ -9,6 +9,6 @@ Allows the sender to teleport to their home location. This takes three seconds.
 * /medievalfactions home
 * /factions home
 
-Permissions
+## Permissions
 * mf.home
 * mf.default
