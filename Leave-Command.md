@@ -9,6 +9,6 @@ Allows the sender to leave their faction. If they are the owner and the faction 
 * /medievalfactions leave
 * /factions leave
 
-Permissions
+## Permissions
 * mf.leave
 * mf.default
