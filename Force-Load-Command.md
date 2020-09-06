@@ -15,4 +15,4 @@ Allows the sender to force the plugin to load from storage if they have permissi
 
 ## Permissions
 * mf.forceload
-* mf.default
+* mf.admin
