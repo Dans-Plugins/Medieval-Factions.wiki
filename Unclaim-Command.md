@@ -9,6 +9,6 @@ Allows the sender to unclaim a chunk of land (16x16 blocks) for their faction if
 * /medievalfactions unclaim
 * /factions unclaim
 
-Permissions
+## Permissions
 * mf.unclaim
 * mf.default
