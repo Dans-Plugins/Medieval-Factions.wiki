@@ -9,6 +9,6 @@ Allows the sender to kick a player in their faction if they are the owner or an 
 * /medievalfactions kick
 * /factions kick
 
-Permissions
+## Permissions
 * mf.kick
 * mf.default
