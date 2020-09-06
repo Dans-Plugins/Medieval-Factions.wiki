@@ -10,6 +10,6 @@ Allows the sender to attempt to lock a block if it is a lockable block. Once thi
 * /medievalfactions lock
 * /factions lock
 
-Permissions
+## Permissions
 * mf.lock
 * mf.default
