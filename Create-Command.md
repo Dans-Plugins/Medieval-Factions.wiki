@@ -9,6 +9,6 @@ Allows the sender to create a faction if they are not currently in a faction.
 * /medievalfactions create
 * /factions create
 
-# Permissions
+## Permissions
 * mf.create
 * mf.default
