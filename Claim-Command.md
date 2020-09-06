@@ -9,6 +9,6 @@ Allows the sender to claim a chunk of land (16x16 blocks) for their faction if t
 * /medievalfactions claim
 * /factions claim
 
-Permissions
+## Permissions
 * mf.claim
 * mf.default
