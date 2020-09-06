@@ -10,6 +10,6 @@ Shows information about the sender's faction, or about the faction specified in 
 * /medievalfactions info
 * /factions info
 
-Permissions
+## Permissions
 * mf.info
 * mf.default
