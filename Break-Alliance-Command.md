@@ -13,6 +13,6 @@ Allows the sender to break an alliance agreement they previously formed with a f
 * /medievalfactions ba
 * /factions ba
 
-Permissions
+## Permissions
 * mf.breakalliance
 * mf.default
