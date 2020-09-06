@@ -13,6 +13,6 @@ Allows the sender to toggle the autoclaim flag for their faction if they are the
 * /medievalfactions ac
 * /factions ac
 
-Permissions
+## Permissions
 * mf.autoclaim
 * mf.default
