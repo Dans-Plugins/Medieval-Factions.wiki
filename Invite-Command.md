@@ -9,6 +9,6 @@ Allows the sender to invite a player to their faction.
 * /medievalfactions invite
 * /factions invite
 
-Permissions
+## Permissions
 * mf.invite
 * mf.default
