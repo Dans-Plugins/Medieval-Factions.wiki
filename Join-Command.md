@@ -9,6 +9,6 @@ Allows the sender to join a faction they have been invited to.
 * /medievalfactions join
 * /factions join
 
-Permissions
+## Permissions
 * mf.join
 * mf.default
