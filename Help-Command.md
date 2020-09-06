@@ -2,7 +2,7 @@
 Shows a list of helpful commands commands provided by the plugin.
 
 ## Usages
-/mf help (page-number)
+* /mf help (page-number)
 
 ## Aliases
 * /f help
