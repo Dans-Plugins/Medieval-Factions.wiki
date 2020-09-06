@@ -9,6 +9,6 @@ Allows the sender demote an officer in their faction to the member position if t
 * /medievalfactions demote
 * /factions demote
 
-Permissions
+## Permissions
 * mf.demote
 * mf.default
