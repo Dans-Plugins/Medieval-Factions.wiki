@@ -9,6 +9,6 @@ Allows the sender to set their faction description
 * /medievalfactions desc
 * /factions desc
 
-Permissions
+## Permissions
 * mf.desc
 * mf.default
