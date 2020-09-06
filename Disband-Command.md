@@ -9,6 +9,6 @@ Allows the sender to disband their faction if they are the owner.
 * /medievalfactions disband
 * /factions disband
 
-Permissions
+## Permissions
 * mf.disband
 * mf.default
