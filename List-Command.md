@@ -9,6 +9,6 @@ Shows a list of factions, including their power, members and land claims.
 * /medievalfactions list
 * /factions list
 
-Permissions
+## Permissions
 * mf.list
 * mf.default
