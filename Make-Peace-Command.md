@@ -13,6 +13,6 @@ Allows the sender to attempt to make peace with a faction. Both factions must ru
 * /medievalfactions mp
 * /factions mp
 
-Permissions
+## Permissions
 * mf.makepeace
 * mf.default
