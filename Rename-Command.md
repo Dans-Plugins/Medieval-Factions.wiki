@@ -9,6 +9,6 @@ Allows the sender to rename their faction. This will also affect their claims, l
 * /medievalfactions rename
 * /factions rename
 
-Permissions
+## Permissions
 * mf.rename
 * mf.default
