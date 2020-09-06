@@ -1,7 +1,7 @@
-**Description**
+## Description
 Shows a list of helpful commands commands provided by the plugin.
 
-**Aliases**
+## Aliases
 * /f help
 * /medievalfactions help
 * /factions help
