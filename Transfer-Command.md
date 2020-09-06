@@ -9,6 +9,6 @@ Allows the sender to transfer ownership of their faction (if they are the owner)
 * /medievalfactions transfer
 * /factions transfer
 
-Permissions
+## Permissions
 * mf.transfer
 * mf.default
