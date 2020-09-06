@@ -1,0 +1,1 @@
+[View this plugin's SpigotMC page here!](https://www.spigotmc.org/resources/medieval-factions.79941/)!
