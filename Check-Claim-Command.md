@@ -13,6 +13,6 @@ Allows the sender to check if a chunk of land (16x16 blocks) is claimed.
 * /medievalfactions cc
 * /factions cc
 
-Permissions
+## Permissions
 * mf.checkclaim
 * mf.default
