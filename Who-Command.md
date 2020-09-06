@@ -9,6 +9,6 @@ Allows the sender to view a players' faction's info page. Useful for checking if
 * /medievalfactions who
 * /factions who
 
-Permissions
+## Permissions
 * mf.who
 * mf.default
