@@ -1,5 +1,5 @@
 ## Description
-Allows the demote an officer in their faction to the member position.
+Allows the sender demote an officer in their faction to the member position if they are the owner.
 
 ## Usages
 * /mf demote (player-name)
