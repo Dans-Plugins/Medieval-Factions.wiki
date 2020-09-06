@@ -10,6 +10,6 @@ Shows a list of members who belong to the sender's faction, or who belong to the
 * /medievalfactions members
 * /factions members
 
-Permissions
+## Permissions
 * mf.members
 * mf.default
