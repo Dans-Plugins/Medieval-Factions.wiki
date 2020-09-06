@@ -13,6 +13,6 @@ Allows the sender to declare war on another faction. Players cannot declare war 
 * /medievalfactions dw
 * /factions dw
 
-Permissions
+## Permissions
 * mf.declarewar
 * mf.default
