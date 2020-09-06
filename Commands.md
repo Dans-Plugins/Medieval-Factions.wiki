@@ -10,7 +10,7 @@ What follows is a list of commands provided by Medieval Factions, in the order p
 * [/mf join](https://github.com/DansPlugins/Medieval-Factions/wiki/Join-Command)
 * [/mf leave](https://github.com/DansPlugins/Medieval-Factions/wiki/Leave-Command)
 * [/mf create](https://github.com/DansPlugins/Medieval-Factions/wiki/Create-Command)
-* [/mf invite](https://github.com/DansPlugins/Medieval-Factions/wiki/Invte-Command)
+* [/mf invite](https://github.com/DansPlugins/Medieval-Factions/wiki/Invite-Command)
 * [/mf desc](https://github.com/DansPlugins/Medieval-Factions/wiki/Desc-Command)
 * [/mf kick](https://github.com/DansPlugins/Medieval-Factions/wiki/Kick-Command)
 * [/mf transfer](https://github.com/DansPlugins/Medieval-Factions/wiki/Transfer-Command)
