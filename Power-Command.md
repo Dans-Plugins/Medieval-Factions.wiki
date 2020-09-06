@@ -10,6 +10,6 @@ Allows the sender to view their power level or the power level of another player
 * /medievalfactions power
 * /factions power
 
-Permissions
+## Permissions
 * mf.power
 * mf.default
