@@ -1,3 +1,5 @@
+**This is no longer a command in the plugin as of v3.5.1**
+
 ## Description
 Allows the sender to force the plugin to load from storage if they have permission. Warning: This will overwrite any factions currently in memory.
 
