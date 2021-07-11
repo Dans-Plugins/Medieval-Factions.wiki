@@ -1,4 +1,4 @@
-## Commands in 4.2
+## List of Commands - 4.2
 * /mf addlaw - Add a law to your faction.
 * /mf ally - Attempt to ally with a faction.
 * /mf autoclaim - Toggle auto claim, making land claiming easier.
