@@ -9,3 +9,6 @@
 - [Known Bugs](https://github.com/DansPlugins/Medieval-Factions/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
 - [Planned Features](https://github.com/DansPlugins/Medieval-Factions/issues?q=is%3Aopen+is%3Aissue+label%3AEpic)
 - [Planned Improvements](https://github.com/DansPlugins/Medieval-Factions/issues?q=is%3Aopen+is%3Aissue+label%3Aimprovement)
+
+## bStats
+You can view the bStats page for the plugin [here](https://bstats.org/plugin/bukkit/Medieval%20Factions/8929).
