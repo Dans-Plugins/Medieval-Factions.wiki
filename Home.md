@@ -21,3 +21,6 @@ Please fill out a bug report [here](https://github.com/dmccoystephenson/Medieval
 
 ## bStats
 You can view the bStats page for the plugin [here](https://bstats.org/plugin/bukkit/Medieval%20Factions/8929).
+
+## Looking to create an add-on plugin?
+I recommend using FactionsBridge by Retrix_Solutions. It would make your add-on plugin usable across a number of factions implementations.
