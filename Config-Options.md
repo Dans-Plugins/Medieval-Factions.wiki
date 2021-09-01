@@ -26,23 +26,15 @@ factionMaxGateArea | 64 | (description) |
 surroundedChunksProtected | true | (description) |
 zeroPowerFactionsGetDisbanded | false | (description) |
 vassalContributionPercentageMultiplier | 0.75 | (description) |
-(name) | (default value) | (description) |
-(name) | (default value) | (description) |
-(name) | (default value) | (description) |
-(name) | (default value) | (description) |
+nonMembersCanInteractWithDoors | false | (description) |
+playersChatWithPrefixes | true | (description) |
+maxClaimRadius | 3 | (description) |
+languageid | en-us | (description) |
+chatSharedInVassalageTrees | true | (description) |
+(name) | (default value) | (description) 
 (name) | (default value) | (description) |
 (name) | (default value) | (description) |
 
-        MedievalFactions.getInstance().getConfig().addDefault("", );
-        MedievalFactions.getInstance().getConfig().addDefault("", );
-        MedievalFactions.getInstance().getConfig().addDefault("", );
-        MedievalFactions.getInstance().getConfig().addDefault("", );
-        MedievalFactions.getInstance().getConfig().addDefault("", );
-        MedievalFactions.getInstance().getConfig().addDefault("nonMembersCanInteractWithDoors", false);
-        MedievalFactions.getInstance().getConfig().addDefault("playersChatWithPrefixes", true);
-        MedievalFactions.getInstance().getConfig().addDefault("maxClaimRadius", 3);
-        MedievalFactions.getInstance().getConfig().addDefault("languageid", "en-us");
-        MedievalFactions.getInstance().getConfig().addDefault("chatSharedInVassalageTrees", true);
         MedievalFactions.getInstance().getConfig().addDefault("allowAllyInteraction", false);
         MedievalFactions.getInstance().getConfig().addDefault("allowVassalageTreeInteraction", false);
         MedievalFactions.getInstance().getConfig().addDefault("factionChatColor", "gold");
