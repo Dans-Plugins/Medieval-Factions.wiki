@@ -1,5 +1,11 @@
-# What are faction flags?
-Faction flags are per-faction configuration options. They allow server owners to customize the functionality of their factions.
+# What are config options?
+Config options allow server owners to customize the functionality of the plugin.
+
+# Where are config options found?
+Config options can be viewed by typing /mf config show [ 1 | 2 ] in game. Alternatively, they can be found in the config.yml file in the "MedievalFactions" folder located in your "plugins" folder.
+
+# How do I set a config option?
+You can set a config option by typing /mf config set (option) (value).
 
 # Faction Flag Descriptions
 Name | Default Value | Description | Notes
