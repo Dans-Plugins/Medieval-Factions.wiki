@@ -1,3 +1,6 @@
+# What are faction flags?
+Faction flags are per-faction configuration options. They allow server owners to customize the functionality of their factions.
+
 # Faction Flag Descriptions
 Name | Purpose | Notes
 ------------ | ------------- | ------------
