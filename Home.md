@@ -7,8 +7,8 @@
 - [FAQ](https://github.com/dmccoystephenson/Medieval-Factions/wiki/FAQ)
 - [Config Options](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Config-Options)
 - [Faction Flags](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Faction-Flags)
-- [Major Version Changes](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Major-Version-Changes)
 - [List of Placeholders](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Placeholders)
+- [Major Version Changes](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Major-Version-Changes)
 - [Releases](https://github.com/dmccoystephenson/Medieval-Factions/releases)
 
 ## Project Planning
