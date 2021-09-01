@@ -6,7 +6,7 @@
 - [List of Commands](https://github.com/DansPlugins/Medieval-Factions/wiki/Commands)
 - [FAQ](https://github.com/dmccoystephenson/Medieval-Factions/wiki/FAQ)
 - [Faction Flags](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Faction-Flags)
-- [Config Options (coming soon)](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Config-Options)
+- [Config Options](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Config-Options)
 - [Major Version Changes](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Major-Version-Changes)
 - [List of Placeholders](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Placeholders)
 - [Releases](https://github.com/dmccoystephenson/Medieval-Factions/releases)
