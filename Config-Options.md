@@ -41,9 +41,3 @@ randomFactionAssignment | false | (description) |
 allowNeutrality | false | (description) |
 showPrefixesInFactionChat | false | (description) |
 debugMode | false | (description) |
-
-        MedievalFactions.getInstance().getConfig().addDefault("", );
-        MedievalFactions.getInstance().getConfig().addDefault("", );
-        MedievalFactions.getInstance().getConfig().addDefault("", );
-        MedievalFactions.getInstance().getConfig().addDefault("", );
-        MedievalFactions.getInstance().getConfig().addDefault("", );
