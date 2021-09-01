@@ -5,8 +5,11 @@ Medieval Factions is a system of mechanics that allows for the simulation of sov
 ## How do I make factions claim more land?
 A faction is able to claim as much land as their cumulative power level allows. The cumulative power level is made up of the sum of the power levels of the members of the faction. This will allow you and your other members to gain more power through killing/scheduled increases which will increase your cumulative power level which is tied to how much land your faction can claim.
 
-## How do I change a config setting?
-Type /mf config show to view the config. Type /mf config set (option) (value) to change a config setting. After this, you may have to restart the server. This must be done in-game with these commands, or else the changes won't save upon a restart.
+## Where are config options found?
+Config options can be viewed by typing /mf config show [ 1 | 2 ] in game. Alternatively, they can be found in the config.yml file in the "MedievalFactions" folder located in your "plugins" folder.
+
+## How do I set a config option?
+You can set a config option by typing /mf config set (option) (value).
 
 ## How do I change the language of the plugin?
 To change what language the plugin is using, modify the "languageid" config option to one of the supported languages found in the plugin information outputted when you type /mf with no arguments.
@@ -16,15 +19,6 @@ To use your own translation for the plugin, rename the en-us.tsv file in the "la
 
 ## Locks aren't working on 1.12.2! What do I do?
 This is a known issue, and you can check its progress here.
-
-## What are config options?
-Config options allow server owners to customize the functionality of the plugin.
-
-## Where are config options found?
-Config options can be viewed by typing /mf config show [ 1 | 2 ] in game. Alternatively, they can be found in the config.yml file in the "MedievalFactions" folder located in your "plugins" folder.
-
-## How do I set a config option?
-You can set a config option by typing /mf config set (option) (value).
 
 ## What are faction flags?
 Faction flags are per-faction configuration options. They allow server owners to customize the functionality of their factions.
