@@ -13,26 +13,28 @@ laddersPlaceableInEnemyFactionTerritory | true | (description) |
 minutesBeforeInitialPowerIncrease | 30 | (description) |
 minutesBetweenPowerIncreases | 60 | (description) |
 warsRequiredForPVP | true | (description) |
-(name) | (default value) | (description) |
-(name) | (default value) | (description) |
+factionOwnerMultiplier | 2.0 | (description) |
+officerPerMemberCount | 5 | (description) |
+factionOfficerMultiplier | 1.5 | (description) |
+powerDecreases | true | (description) |
+minutesBetweenPowerDecreases | 1440 | (description) |
+minutesBeforePowerDecrease | 20160 | (description) |
+powerDecreaseAmount | 1 | (description) |
+factionMaxNameLength | 20 | (description) |
+factionMaxNumberGates | 5 | (description) |
+factionMaxGateArea | 64 | (description) |
+surroundedChunksProtected | true | (description) |
+zeroPowerFactionsGetDisbanded | false | (description) |
+vassalContributionPercentageMultiplier | 0.75 | (description) |
 (name) | (default value) | (description) |
 (name) | (default value) | (description) |
 (name) | (default value) | (description) |
 
         MedievalFactions.getInstance().getConfig().addDefault("", );
-        MedievalFactions.getInstance().getConfig().addDefault("factionOwnerMultiplier", 2.0);
-        MedievalFactions.getInstance().getConfig().addDefault("officerPerMemberCount", 5);
-        MedievalFactions.getInstance().getConfig().addDefault("factionOfficerMultiplier", 1.5);
-        MedievalFactions.getInstance().getConfig().addDefault("powerDecreases", true);
-        MedievalFactions.getInstance().getConfig().addDefault("minutesBetweenPowerDecreases", 1440);
-        MedievalFactions.getInstance().getConfig().addDefault("minutesBeforePowerDecrease", 20160);
-        MedievalFactions.getInstance().getConfig().addDefault("powerDecreaseAmount", 1);
-        MedievalFactions.getInstance().getConfig().addDefault("factionMaxNameLength", 20);
-        MedievalFactions.getInstance().getConfig().addDefault("factionMaxNumberGates", 5);
-        MedievalFactions.getInstance().getConfig().addDefault("factionMaxGateArea", 64);
-        MedievalFactions.getInstance().getConfig().addDefault("surroundedChunksProtected", true);
-        MedievalFactions.getInstance().getConfig().addDefault("zeroPowerFactionsGetDisbanded", false);
-        MedievalFactions.getInstance().getConfig().addDefault("vassalContributionPercentageMultiplier", 0.75);
+        MedievalFactions.getInstance().getConfig().addDefault("", );
+        MedievalFactions.getInstance().getConfig().addDefault("", );
+        MedievalFactions.getInstance().getConfig().addDefault("", );
+        MedievalFactions.getInstance().getConfig().addDefault("", );
         MedievalFactions.getInstance().getConfig().addDefault("nonMembersCanInteractWithDoors", false);
         MedievalFactions.getInstance().getConfig().addDefault("playersChatWithPrefixes", true);
         MedievalFactions.getInstance().getConfig().addDefault("maxClaimRadius", 3);
