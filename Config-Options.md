@@ -29,6 +29,9 @@ vassalContributionPercentageMultiplier | 0.75 | (description) |
 (name) | (default value) | (description) |
 (name) | (default value) | (description) |
 (name) | (default value) | (description) |
+(name) | (default value) | (description) |
+(name) | (default value) | (description) |
+(name) | (default value) | (description) |
 
         MedievalFactions.getInstance().getConfig().addDefault("", );
         MedievalFactions.getInstance().getConfig().addDefault("", );
