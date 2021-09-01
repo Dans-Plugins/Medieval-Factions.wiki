@@ -54,5 +54,3 @@
 * Lieges can be vassals as well.
 * Lieges are granted bonus power proportional to their vassals' power. If a liege drops below 50% of its maximum cumulative power, it will no longer receive their vassal bonuses.
 * Vassals cannot be declared war on by any factions except those with the same liege.
-
-Vassal factions
