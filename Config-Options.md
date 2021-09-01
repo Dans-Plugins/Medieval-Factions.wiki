@@ -7,7 +7,7 @@ Config options can be viewed by typing /mf config show [ 1 | 2 ] in game. Altern
 # How do I set a config option?
 You can set a config option by typing /mf config set (option) (value).
 
-# Faction Flag Descriptions
+# Config Option Descriptions
 Name | Default Value | Description | Notes
 ------------ | ------------- | ------------ | ------------
 version | Current version | (description) |
