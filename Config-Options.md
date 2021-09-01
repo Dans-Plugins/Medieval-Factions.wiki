@@ -31,17 +31,19 @@ playersChatWithPrefixes | true | (description) |
 maxClaimRadius | 3 | (description) |
 languageid | en-us | (description) |
 chatSharedInVassalageTrees | true | (description) |
-(name) | (default value) | (description) 
-(name) | (default value) | (description) |
-(name) | (default value) | (description) |
+allowAllyInteraction | false | (description) 
+allowVassalageTreeInteraction | false | (description) |
+factionChatColor | gold | (description) |
+territoryAlertPopUp | true | (description) |
+territoryAlertColor | white | (description) |
+territoryIndicatorActionbar | true | (description) |
+randomFactionAssignment | false | (description) |
+allowNeutrality | false | (description) |
+showPrefixesInFactionChat | false | (description) |
+debugMode | false | (description) |
 
-        MedievalFactions.getInstance().getConfig().addDefault("allowAllyInteraction", false);
-        MedievalFactions.getInstance().getConfig().addDefault("allowVassalageTreeInteraction", false);
-        MedievalFactions.getInstance().getConfig().addDefault("factionChatColor", "gold");
-        MedievalFactions.getInstance().getConfig().addDefault("territoryAlertPopUp", true);
-        MedievalFactions.getInstance().getConfig().addDefault("territoryAlertColor", "white");
-        MedievalFactions.getInstance().getConfig().addDefault("territoryIndicatorActionbar", true);
-        MedievalFactions.getInstance().getConfig().addDefault("randomFactionAssignment", false);
-        MedievalFactions.getInstance().getConfig().addDefault("allowNeutrality", false);
-        MedievalFactions.getInstance().getConfig().addDefault("showPrefixesInFactionChat", false);
-        MedievalFactions.getInstance().getConfig().addDefault("debugMode", false);
+        MedievalFactions.getInstance().getConfig().addDefault("", );
+        MedievalFactions.getInstance().getConfig().addDefault("", );
+        MedievalFactions.getInstance().getConfig().addDefault("", );
+        MedievalFactions.getInstance().getConfig().addDefault("", );
+        MedievalFactions.getInstance().getConfig().addDefault("", );
