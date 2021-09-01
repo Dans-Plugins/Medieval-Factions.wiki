@@ -12,6 +12,7 @@ Before you join a faction, you have to be invited. If someone invites you, you w
 If you would rather lead a civilization rather than join one, type /mf create (faction-name).
 To invite others to your faction, type /mf invite (player-name).
 To set the description of your faction, type /mf desc (description).
+
 To view the laws of your faction, type /mf laws.
 To add a law, type /mf addlaw (law) or /mf al (law).
 To remove a law, type /mf (removelaw (number) or /mf rl (number).
@@ -35,6 +36,7 @@ To conquer someone's land, type /mf claim in their territory. This is only possi
 ### **Alliances**
 Factions can be allied with one another. Allies can't declare war on each other. When someone declares war on a faction, all of the allies of that factions declare war back.
 To view who you are allied with, type /mf info.
+
 To request an alliance with another faction, type /mf ally (faction). Both factions must request an alliance before an alliance is made.
 To break an alliance with another faction, type /mf breakalliance (faction).
 
@@ -43,6 +45,12 @@ Locks only work on claimed land, so if land is unclaimed or conquered, locks wil
 You can only lock chests or doors right now.
 To lock something, type /mf lock and right click it. Type /mf lock cancel to cancel this.
 To unlock something, type /mf unlock and right click it. Type /mf unlock cancel to cancel this.
+
 To check who has access to something, type /mf checkaccess or /mf cc and right click it. Type /mf checkaccess cancel or /mf cc cancel to cancel this.
 To grant access to something for someone, type /mf grantaccess (player) or /mf ga (player) and right click it. Type /mf grantaccess cancel or /mf ga cancel to cancel this.
 To revoke access to something for someone, type /mf revokeaccess (player) or /mf ra (player) and right click it. Type /mf revokeaccess cancel or /mf ra cancel to cancel this.
+
+### **Vassals**
+Factions can vassalize other factions. When one faction agrees to be another's vassal, they are essentially swearing loyalty. If a faction has one or more vassals, they are considered a liege. Lieges can be vassals as well.
+
+Vassal factions
