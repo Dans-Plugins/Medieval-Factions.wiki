@@ -45,6 +45,7 @@
 * bypass protections with /mf bypass
 * view the config with /mf config show
 * set a config option with /mf config set (option) (value)
+
 ...and much more.
 
 ## In addition to these commands, the plugin also:
@@ -82,4 +83,5 @@
 * makes players keep items in faction territory when they die but aren't killed
 * stops hostile mobs spawning in faction territory
 * informs the player if they have entered an unrecognized command
+
 ...and much more.
