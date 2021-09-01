@@ -16,3 +16,12 @@ To use your own translation for the plugin, rename the en-us.tsv file in the "la
 
 ## Locks aren't working on 1.12.2! What do I do?
 This is a known issue, and you can check its progress here.
+
+## What are config options?
+Config options allow server owners to customize the functionality of the plugin.
+
+## Where are config options found?
+Config options can be viewed by typing /mf config show [ 1 | 2 ] in game. Alternatively, they can be found in the config.yml file in the "MedievalFactions" folder located in your "plugins" folder.
+
+## How do I set a config option?
+You can set a config option by typing /mf config set (option) (value).
