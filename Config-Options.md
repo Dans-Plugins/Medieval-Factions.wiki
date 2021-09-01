@@ -2,21 +2,24 @@
 Faction flags are per-faction configuration options. They allow server owners to customize the functionality of their factions.
 
 # Faction Flag Descriptions
-Name | Description | Notes
------------- | ------------- | ------------
-(name) | (description) |
-(name) | (description) |
-(name) | (description) |
+Name | Default Value | Description | Notes
+------------ | ------------- | ------------ | ------------
+version | Current version | (description) |
+initialMaxPowerLevel | 20 | (description) |
+initialPowerLevel | 5 | (description) |
+powerIncreaseAmount | 2 | (description) |
+mobsSpawnInFactionTerritory | false | (description) |
+laddersPlaceableInEnemyFactionTerritory | true | (description) |
+minutesBeforeInitialPowerIncrease | 30 | (description) |
+minutesBetweenPowerIncreases | 60 | (description) |
+warsRequiredForPVP | true | (description) |
+(name) | (default value) | (description) |
+(name) | (default value) | (description) |
+(name) | (default value) | (description) |
+(name) | (default value) | (description) |
+(name) | (default value) | (description) |
 
-        MedievalFactions.getInstance().getConfig().addDefault("version", MedievalFactions.getInstance().getVersion());
-        MedievalFactions.getInstance().getConfig().addDefault("initialMaxPowerLevel", 20);
-        MedievalFactions.getInstance().getConfig().addDefault("initialPowerLevel", 5);
-        MedievalFactions.getInstance().getConfig().addDefault("powerIncreaseAmount", 2);
-        MedievalFactions.getInstance().getConfig().addDefault("mobsSpawnInFactionTerritory", false);
-        MedievalFactions.getInstance().getConfig().addDefault("laddersPlaceableInEnemyFactionTerritory", true);
-        MedievalFactions.getInstance().getConfig().addDefault("minutesBeforeInitialPowerIncrease", 30);
-        MedievalFactions.getInstance().getConfig().addDefault("minutesBetweenPowerIncreases", 60);
-        MedievalFactions.getInstance().getConfig().addDefault("warsRequiredForPVP", true);
+        MedievalFactions.getInstance().getConfig().addDefault("", );
         MedievalFactions.getInstance().getConfig().addDefault("factionOwnerMultiplier", 2.0);
         MedievalFactions.getInstance().getConfig().addDefault("officerPerMemberCount", 5);
         MedievalFactions.getInstance().getConfig().addDefault("factionOfficerMultiplier", 1.5);
