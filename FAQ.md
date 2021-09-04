@@ -28,3 +28,12 @@ Faction flags can be viewed by typing /mf flags show in game.
 
 ## How do I set a faction flag?
 You can set a config option by typing /mf flags set (flag) (value).
+
+## Does Medieval Factions have economic mechanics?
+At this time, the plugin does not have economic mechanics. I am considering implementing some, however. I do have another plugin called Medieval Economy that has economic mechanics.
+
+## Does Medieval Factions involve chat formatting?
+Medieval Factions does have chat formatting involved, specifically prefixes and faction chat. Prefixes can be disabled through a config option.
+
+## How do you claim land?
+You can claim land with the /mf claim command.
