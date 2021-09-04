@@ -11,7 +11,7 @@ The location of the primary class for the API is
 - Checking if a player is a member of a faction.
 - Checking if a player is an officer of a faction.
 - Forcing a player to leave faction chat.
-- Cancelling occurrences of claiming, creating, disbanding, joining, kicking, leaving, renaming, and war.
+- Cancelling occurrences of claiming, creating, disbanding, joining, kicking, leaving, renaming, and wars starting or ending.
 
 # Classes
 ## General
