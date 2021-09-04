@@ -2,7 +2,7 @@
 Right now, the API is only available in v4.2.2-alpha-1, which can be downloaded [here](https://github.com/dmccoystephenson/Medieval-Factions/releases/tag/v4.2.2-alpha-1).
 
 # Location
-The location of the primary class for the API is 
+The location of the primary class for the API is src/main/java/dansplugins/factionsystem/externalapi/MedievalFactionsAPI.java
 
 # Currently Possible
 - Getting a faction by name or player.
