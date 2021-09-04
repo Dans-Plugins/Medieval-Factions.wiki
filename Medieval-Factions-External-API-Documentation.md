@@ -1,4 +1,7 @@
 # Medieval Factions - External API
+## Download
+Right now, the API is only available in v4.2.2-alpha-1, which can be downloaded [here](https://github.com/dmccoystephenson/Medieval-Factions/releases/tag/v4.2.2-alpha-1).
+
 ## Classes
 ### General
 - MedievalFactionsAPI
