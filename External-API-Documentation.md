@@ -4,7 +4,8 @@ The API is available in v4.2.2-alpha-2, which can be downloaded [here](https://g
 # Adding the JAR to a Maven project in IntelliJ
 1) Copy the JAR into the root folder of your project.
 2) Add this to your pom.xml in the dependencies section:
->    <dependency>
+>
+    <dependency>
       <groupId>dansplugins</groupId>
       <artifactId>Medieval-Factions</artifactId>
       <version>v4.2.2-alpha-1</version>
