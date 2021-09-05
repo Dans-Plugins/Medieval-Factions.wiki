@@ -8,9 +8,9 @@ The API is available in v4.2.2-alpha-2, which can be downloaded [here](https://g
     <dependency>
       <groupId>dansplugins</groupId>
       <artifactId>Medieval-Factions</artifactId>
-      <version>**(version)**</version>
+      <version>(version)</version>
       <scope>system</scope>
-      <systemPath>${project.basedir}/Medieval-Factions-**(version)**.jar</systemPath>
+      <systemPath>${project.basedir}/Medieval-Factions-(version).jar</systemPath>
     </dependency>
 3) Add the JAR as a module in File --> Project Structure --> Modules.
 
