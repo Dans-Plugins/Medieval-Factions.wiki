@@ -17,4 +17,4 @@ vassalageTreeCanInteractWithLand | When enabled, players in factions in the fact
 neutral | When enabled, the faction is prevented from declaring war and protected from being declared war on. | This faction flag is only available if an associated config option is enabled.
 dynmapTerritoryColor | Color of claimed land on the Dynmap. |
 territoryAlertColor | Color of territory alert. |
-prefixColor | Color of faction chat prefix. | This faction flag is only available if an associated config option is enabled.
+prefixColor | Color of faction chat prefix. | This faction flag is only available if the "playersChatWithPrefixes" config option is set to true.
