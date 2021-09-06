@@ -1,5 +1,5 @@
 # What are faction flags?
-Faction flags are per-faction configuration options. They allow server owners to customize the functionality of their factions.
+Faction flags are per-faction configuration options. They allow faction owners to customize the functionality of their factions.
 
 # Where are faction flags found?
 Faction flags can be viewed by typing /mf flags show in game.
