@@ -17,15 +17,6 @@ The API is available in v4.2.2-alpha-2, which can be downloaded [here](https://g
 # Location
 The location of the primary class for the API is "src/main/java/dansplugins/factionsystem/externalapi/MedievalFactionsAPI.java".
 
-# Currently Possible
-- Getting a faction by name or player.
-- Getting the name of a faction.
-- Getting the owner of a faction.
-- Checking if a player is a member of a faction.
-- Checking if a player is an officer of a faction.
-- Forcing a player to leave faction chat.
-- Cancelling occurrences of claiming, creating, disbanding, joining, kicking, leaving, renaming, and wars starting or ending.
-
 # Classes
 ## General
 - MedievalFactionsAPI
