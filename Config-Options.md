@@ -38,12 +38,12 @@ maxClaimRadius | 3 | The maximum number a player can use with the /mf claim (num
 languageid | en-us | The language ID of the translation you want to use, whether it be supported or unsupported. |
 chatSharedInVassalageTrees | true | Whether or not chat is shared between the factions a faction's vassalage tree (the web of lieges and vassals) |
 allowAllyInteraction | false | Whether or not allies can interact with claimed land by default. 
-allowVassalageTreeInteraction | false | Whether or not factions in a vassalage tree can interact with each other's land by default |
-factionChatColor | gold | The color of faction chat by default |
-territoryAlertPopUp | true | Whether or not the territory alert pops up |
-territoryAlertColor | white | Color of the territory alert |
-territoryIndicatorActionbar | true | Whether or not the territory alert shows up in the action bar |
-randomFactionAssignment | false | When enabled, new players are randomly assigned to a faction |
-allowNeutrality | false | When enabled, factions can designate themselves as "neutral", making it impossible for them to participate in war |
-showPrefixesInFactionChat | false | Whether or not faction prefixes are shown in faction chat |
-debugMode | false | When enabled, debug messages will be printed |
+allowVassalageTreeInteraction | false | Whether or not factions in a vassalage tree can interact with each other's land by default. |
+factionChatColor | gold | The color of faction chat by default. |
+territoryAlertPopUp | true | Whether or not the territory alert pops up. |
+territoryAlertColor | white | Color of the territory alert. |
+territoryIndicatorActionbar | true | Whether or not the territory alert shows up in the action bar. |
+randomFactionAssignment | false | When enabled, new players are randomly assigned to a faction. |
+allowNeutrality | false | When enabled, factions can designate themselves as "neutral", making it impossible for them to participate in war. |
+showPrefixesInFactionChat | false | Whether or not faction prefixes are shown in faction chat. |
+debugMode | false | When enabled, debug messages will be printed. |
