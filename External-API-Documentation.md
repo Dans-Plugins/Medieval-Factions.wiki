@@ -33,5 +33,5 @@ The location of the primary class for the API is "src/main/java/dansplugins/fact
 - FactionWarEndEvent
 - FactionWarStartEvent
 
-# Projects Which Utilize the External API
+# Projects Using the External API
 1) [Fiefs](https://github.com/dmccoystephenson/Fiefs)
