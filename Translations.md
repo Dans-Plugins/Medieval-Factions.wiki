@@ -5,14 +5,13 @@ If you would like to help translate the plugin into another language, please con
 * English (en-us)
 * Spanish (es)
 * Russian (ru)
-* Brazilian Portuguese (pt-br) (not in a release version yet)
+* Portugese Brazilian (pt-br) (not in a release version yet)
 * German (de) (not in a release version yet)
 
 # Translations in Progress
 * Dutch (nl)
 * Swedish (sv)
 * French (fr)
-
 * Polish (pl)
 
 # Help
