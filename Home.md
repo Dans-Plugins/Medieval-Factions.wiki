@@ -1,15 +1,18 @@
 # Medieval Factions Wiki
 
-## Useful Links For Server Owners and Players
+## Useful Links For Server Owners
 - [What is Medieval Factions?](https://github.com/DansPlugins/Medieval-Factions/wiki/What-is-this%3F)
-- [User Guide](https://github.com/DansPlugins/Medieval-Factions/wiki/Guide)
-- [List of Commands](https://github.com/DansPlugins/Medieval-Factions/wiki/Commands)
-- [FAQ](https://github.com/dmccoystephenson/Medieval-Factions/wiki/FAQ)
+- [Installation Info]
 - [Config Options](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Config-Options)
-- [Faction Flags](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Faction-Flags)
 - [List of Placeholders](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Placeholders)
 - [Major Version Changes](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Major-Version-Changes)
 - [Releases](https://github.com/dmccoystephenson/Medieval-Factions/releases)
+
+## Useful Links for Players
+- [User Guide](https://github.com/DansPlugins/Medieval-Factions/wiki/Guide)
+- [List of Commands](https://github.com/DansPlugins/Medieval-Factions/wiki/Commands)
+- [FAQ](https://github.com/dmccoystephenson/Medieval-Factions/wiki/FAQ)
+- [Faction Flags](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Faction-Flags)
 
 ## Project Planning
 - [Notes for Developers](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Developer-Notes)
