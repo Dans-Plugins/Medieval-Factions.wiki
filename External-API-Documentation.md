@@ -2,7 +2,7 @@
 The API is available in v4.3-beta-1, which can be downloaded [here](https://github.com/dmccoystephenson/Medieval-Factions/releases/tag/v4.3-beta-1).
 
 # Adding the JAR to a Maven project in IntelliJ
-1) Copy the JAR into the root folder of your project.
+1) Copy the JAR into a folder in your project.
 2) Add this to your pom.xml in the dependencies section:
 >
     <dependency>
@@ -10,9 +10,14 @@ The API is available in v4.3-beta-1, which can be downloaded [here](https://gith
       <artifactId>Medieval-Factions</artifactId>
       <version>(version)</version>
       <scope>system</scope>
-      <systemPath>${project.basedir}/Medieval-Factions-(version).jar</systemPath>
+      <systemPath>${project.basedir}/(path-to-JAR)/Medieval-Factions-(version).jar</systemPath>
     </dependency>
+
+![](https://i.imgur.com/9VFIWRH.png)
+
 3) Add the JAR as a module in File --> Project Structure --> Modules.
+
+![](https://i.imgur.com/VJL9qcZ.png)
 
 # Location
 The location of the primary class for the API is "src/main/java/dansplugins/factionsystem/externalapi/MedievalFactionsAPI.java".
