@@ -37,3 +37,9 @@ Medieval Factions does have chat formatting involved, specifically prefixes and 
 
 ## How do you claim land?
 You can claim land with the /mf claim command.
+
+## How do I use the Dynmap-related features?
+In order to view the territory of factions on a dynmap, you need to have Dynmap installed.
+
+### Aternos Users
+As far as I know, Aternos does not offer Dynmap. Please let me know if this changes.
