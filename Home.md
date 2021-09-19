@@ -27,6 +27,10 @@ Please fill out a bug report [here](https://github.com/dmccoystephenson/Medieval
 ## bStats
 You can view the bStats page for the plugin [here](https://bstats.org/plugin/bukkit/Medieval%20Factions/8929).
 
+### Add-on Plugins
+1) [Fiefs](https://github.com/dmccoystephenson/Fiefs)
+2) [Currencies](https://github.com/dmccoystephenson/Currencies)
+
 ## Looking to create an add-on plugin?
 I recommend using [FactionsBridge](https://www.spigotmc.org/resources/factionsbridge.89716/) by [Retrix_Solutions](https://www.spigotmc.org/resources/authors/retrix_solutions.491191/). It would make your add-on plugin usable across a number of factions implementations.
 
