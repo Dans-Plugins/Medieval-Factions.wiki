@@ -1,6 +1,6 @@
 # Medieval Factions Wiki
 
-## Useful Links For Server Owners
+## Useful Links For Operators
 - [What is Medieval Factions?](https://github.com/DansPlugins/Medieval-Factions/wiki/What-is-this%3F)
 - [Installation Info](https://github.com/dmccoystephenson/Medieval-Factions#installation)
 - [Config Options](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Config-Options)
