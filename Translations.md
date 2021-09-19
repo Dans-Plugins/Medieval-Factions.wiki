@@ -20,3 +20,6 @@ To change what language the plugin is using, modify the "languageid" config opti
 
 ## How do I use a translation file that isn't supported?
 To use your own translation for the plugin, rename the en-us.tsv file in the "languages" folder of the "MedievalFactions" folder. Open the file and translate the values for each key accordingly. Then, modify the "languageid" to be your file name without ".tsv". Your translated key values should immediately be used by the plugin.
+
+# Credit
+A list of translators can be found [here](https://github.com/dmccoystephenson/Medieval-Factions#translators).
