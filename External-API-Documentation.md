@@ -41,3 +41,6 @@ The location of the primary class for the API is "src/main/java/dansplugins/fact
 # Projects Using the External API
 1) [Fiefs](https://github.com/dmccoystephenson/Fiefs)
 2) [Currencies](https://github.com/dmccoystephenson/Currencies)
+
+# Integrator Class
+When using this API, I have preferred to use an integrator class to check if the API is available and to get the API itself. [Here](https://github.com/dmccoystephenson/Currencies/blob/main/src/main/java/dansplugins/currencies/MedievalFactionsIntegrator.java) is an example of one such class. Feel free to use this in your own projects
