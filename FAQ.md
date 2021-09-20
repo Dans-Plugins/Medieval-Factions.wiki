@@ -43,3 +43,6 @@ In order to view the territory of factions on a dynmap, you need to have Dynmap 
 
 ### Aternos Users
 As far as I know, Aternos does not offer Dynmap. Please let me know if this changes.
+
+## Can you disable faction protections?
+As of Medieval Factions v4.3, server owners can disable faction protections by setting the "factionProtectionsEnabled" config option to false.
