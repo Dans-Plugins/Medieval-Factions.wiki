@@ -1,5 +1,5 @@
 # Download
-The API is available in v4.31, which can be downloaded [here](https://github.com/dmccoystephenson/Medieval-Factions/releases/tag/v4.3).
+The API is available in v4.3, which can be downloaded [here](https://github.com/dmccoystephenson/Medieval-Factions/releases/tag/v4.3).
 
 # Adding the JAR to a Maven project in IntelliJ
 1) Copy the JAR into a folder in your project.
