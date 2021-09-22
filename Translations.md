@@ -10,7 +10,6 @@ If you would like to help translate the plugin into another language, please con
 * Dutch (nl) (not in a release version yet)
 
 # Translations in Progress
-
 * Swedish (sv)
 * French (fr)
 * Polish (pl)
