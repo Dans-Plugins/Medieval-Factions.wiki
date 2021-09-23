@@ -27,7 +27,7 @@ Please fill out a bug report [here](https://github.com/dmccoystephenson/Medieval
 ## bStats
 You can view the bStats page for the plugin [here](https://bstats.org/plugin/bukkit/Medieval%20Factions/8929).
 
-## Add-on Plugins
+## Expansions
 1) [Fiefs](https://github.com/dmccoystephenson/Fiefs)
 2) [Currencies](https://github.com/dmccoystephenson/Currencies)
 
