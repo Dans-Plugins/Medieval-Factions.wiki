@@ -46,3 +46,6 @@ As far as I know, Aternos does not offer Dynmap. Please let me know if this chan
 
 ## Can you disable faction protections?
 As of Medieval Factions v4.3, server owners can disable faction protections by setting the "factionProtectionsEnabled" config option to false.
+
+## Is the plugin economy-based?
+Unless you install the Currencies expansion, Medieval Factions does not have any economic mechanics.
