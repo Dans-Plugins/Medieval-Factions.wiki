@@ -6,7 +6,7 @@
 - Gates
 - Warfare
 - Alliances
-_ Laws
+- Laws
 - Duels
 - Dynmap Integration
 - Localization
