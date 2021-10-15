@@ -49,3 +49,6 @@ As of Medieval Factions v4.3, server owners can disable faction protections by s
 
 ## Is the plugin economy-based?
 Unless you install the Currencies expansion, Medieval Factions does not have any economic mechanics.
+
+## How can I forcefully remove a faction?
+You can remove a faction by typing /mf disband 'faction name'. This command was implemented before the force command was created.
