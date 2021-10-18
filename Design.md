@@ -1,7 +1,7 @@
 # Design
 ## What is a faction?
 
-![](https://i.imgur.com/knv3nqh.png)
+![](https://i.imgur.com/QeA6zpk.png)
 
 In this project, a faction is considered a **feudal nation** and a nation is considered a **diplomatic, lawful group** of players.
 * They are feudal because they can be vassals or lieges.
