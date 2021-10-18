@@ -2,6 +2,9 @@
 ## What is this?
 Medieval Factions is a system of mechanics that allows for the simulation of sovereign nations. Players can create nations, claim territory, engage in warfare or politics, write laws or hold dueling tournaments, and generally are able to attempt to recreate society somewhat.
 
+## What is a faction?
+In this plugin, a faction is considered a **feudal nation** and a nation is considered a **diplomatic, lawful group** of players. Factions are feudal because they can be vassals or lieges, they are diplomatic because they can have allies and enemies, and they are lawful because they can have laws.
+
 ## How do I make factions claim more land?
 A faction is able to claim as much land as their cumulative power level allows. The cumulative power level is made up of the sum of the power levels of the members of the faction. This will allow you and your other members to gain more power through killing/scheduled increases which will increase your cumulative power level which is tied to how much land your faction can claim.
 
