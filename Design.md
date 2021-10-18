@@ -3,5 +3,4 @@
 
 ![](https://i.imgur.com/ljjI93E.png)
 
-* A faction is a feudal nation.
-* A nation is a diplomatic, lawful group.
+In this project, a faction is considered a **feudal nation** and a nation is considered a **diplomatic, lawful group**.
