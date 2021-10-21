@@ -55,3 +55,6 @@ Unless you install the Currencies expansion, Medieval Factions does not have any
 
 ## How can I forcefully remove a faction?
 You can remove a faction by typing /mf disband 'faction name'. This command was implemented before the force command was created.
+
+## How do I change the color of my claimed territory on the Dynmap?
+You can change the color that your territory shows up as by setting the "dynmapTerritoryColor" faction flag. See the page on faction flags [here](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Faction-Flags).
