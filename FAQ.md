@@ -58,3 +58,9 @@ You can remove a faction by typing /mf disband 'faction name'. This command was 
 
 ## How do I change the color of my claimed territory on the Dynmap?
 You can change the color that your territory shows up as by setting the "dynmapTerritoryColor" faction flag. See the page on faction flags [here](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Faction-Flags).
+
+## Can you view the members of your faction on the Dynmap?
+No. If you click on a faction's territory, you can see their population but not who is in their faction, currently.
+
+## Can you view the vassals of your faction on the Dynmap?
+Yes. If you click on a faction's territory, you can see a list of their vassals.
