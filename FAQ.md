@@ -64,3 +64,6 @@ No. If you click on a faction's territory, you can see their population but not 
 
 ## Can you view the vassals of your faction on the Dynmap?
 Yes. If you click on a faction's territory, you can see a list of their vassals.
+
+## How do you make another faction your vassal?
+You can offer vassalization to other factions by typing /mf vassalize 'faction name'.
