@@ -67,3 +67,6 @@ Yes. If you click on a faction's territory, you can see a list of their vassals.
 
 ## How do you make another faction your vassal?
 You can offer vassalization to other factions by typing /mf vassalize 'faction name'.
+
+## What happens when a faction declares independence from their liege?
+When a faction declares independence, they're breaking a contract they made with their liege. Immediately afterwards, they'll be at war with their prior liege. Their prior liege will then be able to invoke their alliances with other factions to get them to go to war with them as well.
