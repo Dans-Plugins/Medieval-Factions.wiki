@@ -1,5 +1,8 @@
 # Medieval Factions Wiki
 
+## Tutorial Videos
+- [Tutorial Videos](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Tutorial-Videos)
+
 ## Useful Links For Operators
 - [What is Medieval Factions?](https://github.com/DansPlugins/Medieval-Factions/wiki/What-is-this%3F)
 - [Features](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Features)
