@@ -73,3 +73,6 @@ When a faction declares independence, they're breaking a contract they made with
 
 ## How do I get more power?
 Currently, there are two ways you can increase your individual power level. You can either be online for the scheduled power increase, or you can kill other players.
+
+## How does conquering land from other factions work?
+When a faction has more claimed chunks than power, their chunks are conquerable. An officer or the owner of an enemy faction is able to type /mf claim and claim a chunk of their land. A faction's power can be decreased by killing its members or waiting for the faction to go inactive.
