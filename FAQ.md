@@ -5,8 +5,11 @@ Medieval Factions is a system of mechanics that allows for the simulation of sov
 ## What is a faction?
 In this plugin, a faction is considered a **feudal nation** and a nation is considered a **diplomatic, lawful group** of players. Factions are feudal because they can be vassals or lieges, they are diplomatic because they can have allies and enemies, and they are lawful because they can have laws.
 
-## How do I make factions claim more land?
+## How do I make my faction claim more land?
 A faction is able to claim as much land as their cumulative power level allows. The cumulative power level is made up of the sum of the power levels of the members of the faction. This will allow you and your other members to gain more power through killing/scheduled increases which will increase your cumulative power level which is tied to how much land your faction can claim.
+
+## How do I increase the Demesne Limit for my players?
+You can alter the initialMaxPowerLevel config option.
 
 ## Where are config options found?
 Config options can be viewed by typing /mf config show [ 1 | 2 ] in game. Alternatively, they can be found in the config.yml file in the "MedievalFactions" folder located in your "plugins" folder.
