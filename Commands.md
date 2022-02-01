@@ -1,6 +1,99 @@
 ## List of Commands - 4.2.1
 
-### List of User Commands ###
+### **Nation Creation** ###
+
+A new beginning- rise or fall, that's all up to you.
+
+Use `/mf create` to establish your new nation.
+
+**Nation Recruitment**
+> Power comes in number
+> 
+> To recruit others, you may invite them using: `/mf invite [player-name]`
+> Use `/mf join [nation-name]` to prompt the leader of a faction with an approval request or accept an invitation.
+
+**Management**
+> To rename your nation, use the command: `/mf rename [new-name]`
+> 
+> To set your nation description, use the command: `/mf desc [description`
+> 
+> To promote a player to an officer of your nation, use the command: `/mf promote [player-name]`
+> 
+> To set your nation's main-base, use the command: `/mf sethome`
+> 
+> To teleport to your nation's main-base use the command: `/mf home`
+
+**Nation Laws**
+> Order is important to uphold the integrity of a nation and protect it from chaos.
+> 
+> To view the laws of your nation, use the command: `/mf laws`
+> 
+> To add a law, use the command: `/mf al [law description]`
+> 
+> To edit a law, use the command: `/mf el [law number]`
+> 
+> To remove a law, use the command: `/mf rl [law number] [new law description]`
+
+**Nation Territory**
+> Territory is an essential part of any nation, therefore it's crucial to have just enough to sustain your people.
+> 
+> In order to claim land, you must have the appropriate amount of power.
+> 
+> To check the status [whether it is claimed or not] of the current land you're in, use the command: `/mf cc`
+> 
+> To claim land for your faction, use the command: `/mf claim`
+> 
+> To remove your claim on a specific piece of land from your nation, use the command: `/mf unclaim`
+> 
+> To enable auto-claiming [claims land that you walk on automatically], use the command: `/mf ac`
+> 
+> To remove your claim from all your nation's land, use the command: `/mf ua`
+> 
+> To view a text-based map of your claims, use the command: `/mf map`
+
+**Warfare**
+> Without war, one cannot achieve prosperity nor glory.
+> 
+> To view a list of nation/s that you are currently at war with, use the command: `/mf info`
+> 
+> To declare war on a nation, use the command: `/mf dw [nation-name]`
+> 
+> To offer white peace to a nation, use the command: `/mf mp`
+> 
+> To conquer someone's land, use the command: `/mf claim` in their territory. 
+> P.S. [This is only possible if you are at war with the targeted nation and if they have more land than power.]
+
+**Alliances**
+> Form strong bonds with other leaders and rise together under a united banner.
+> 
+> To view a list of nation/s that you are allied with, use the command: `/mf info`
+> 
+> To request the formation of an alliance with another nation, use the command: `/mf ally [nation-name]`
+> 
+> To break your ties with another nation, use the command: `/mf breakalliance [nation-name]`
+> 
+> P.S. [Allies can't declare war on each other | Both nations must send an alliance request in order for the alliance to be formed.]
+
+Addons [Optional]
+
+**Vassals**
+The integration and establishment of subordinating nations is critical in growth.
+
+> To swear your loyalty to another nation or accept an offer, use the command: `/mf swearfealty`
+> 
+> To make an offer to vassalize a nation, use the command: `/mf vassalize [nation-name]`
+
+**Fiefs**
+Fiefs are sub-nations or divisions of a nation that members can create.
+
+> To create a fief, use the command: `/fi create [fief-name]`
+> 
+> To invite players into your fief, use the command: `/fi invite [player-name]`
+> 
+> To disband your fief, use the command: `/fi disband`
+
+Raw Commands:
+
 | Command  | Permission | Usage | Description |
 | ------------- | ------------- | ------------- | ------------- |
 | /mf addlaw | mf.addlaw | /mf addlaw "" | Add a law to your faction. |
