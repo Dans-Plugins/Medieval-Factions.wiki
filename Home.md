@@ -21,9 +21,6 @@
 ## Project Planning
 - [Notes for Developers](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Developer-Notes)
 - [Known Bugs](https://github.com/DansPlugins/Medieval-Factions/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
-- [Planned Features](https://github.com/DansPlugins/Medieval-Factions/issues?q=is%3Aopen+is%3Aissue+label%3AEpic)
-- [Planned Improvements](https://github.com/DansPlugins/Medieval-Factions/issues?q=is%3Aopen+is%3Aissue+label%3Aimprovement)
-
 
 ## Experiencing a bug?
 Please fill out a bug report [here](https://github.com/dmccoystephenson/Medieval-Factions/issues?q=is%3Aissue+is%3Aopen+label%3Abug).
