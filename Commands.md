@@ -92,7 +92,7 @@ Fiefs are sub-nations or divisions of a nation that members can create.
 > 
 > To disband your fief, use the command: `/fi disband`
 
-Raw Commands:
+### Basic Commands: ###
 
 | Command  | Permission | Usage | Description |
 | ------------- | ------------- | ------------- | ------------- |
