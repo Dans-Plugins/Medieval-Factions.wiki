@@ -1,5 +1,5 @@
 # Note
-This page is outdated.
+This page is outdated. For the most up to date see [here](https://github.com/Dans-Plugins/Medieval-Factions/wiki/Commands#basic-commands)
 
 # Permissions
 * mf.default
