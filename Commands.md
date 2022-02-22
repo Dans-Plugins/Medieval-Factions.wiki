@@ -1,4 +1,4 @@
-## List of Commands - 4.2.1
+## List of Commands
 
 ### **Nation Creation** ###
 
