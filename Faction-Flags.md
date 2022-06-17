@@ -7,6 +7,24 @@ Faction flags can be viewed by typing /mf flags show in game.
 # How do I set a faction flag?
 You can set a faction flag by typing /mf flags set (flag) (value).
 
+# What colors are accepted as values?
+* BLACK("#000000"), // Black
+* DARK_BLUE("#151B8D"), // Denim Dark Blue
+* DARK_GREEN("#254117"), // Dark Forest Green
+* DARK_AQUA("#348781"), // Medium Aquamarine
+* DARK_RED("#990012"), // Red Wine
+* DARK_PURPLE("#461B7E"), // Purple Monster
+* DARK_GRAY("#736F6E"), // Gray
+* GOLD("#FDD017"), // Bright Gold
+* GRAY("#B6B6B4"), // Gray Cloud
+* BLUE("#1569C7"), // Blue Eyes
+* GREEN("#41A317"), // Lime Green
+* AQUA("#00FFFF"), // Cyan or Aqua
+* RED("#FF0000"), // Red
+* PURPLE("#FF00FF"), // Magenta
+* YELLOW("#FFFF00"), // Yellow
+* WHITE("#FFFFFF"), // White
+
 # Faction Flag Descriptions
 Name | Description | Notes
 ------------ | ------------- | ------------
