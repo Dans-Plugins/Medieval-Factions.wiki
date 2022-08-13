@@ -21,7 +21,7 @@ You can set a faction flag by typing /mf flags set (flag) (value).
 * GREEN("#41A317"), // Lime Green
 * AQUA("#00FFFF"), // Cyan or Aqua
 * RED("#FF0000"), // Red
-* PURPLE("#FF00FF"), // Magenta
+* LIGHT_PURPLE("#FF00FF"), // Magenta
 * YELLOW("#FFFF00"), // Yellow
 * WHITE("#FFFFFF"), // White
 
