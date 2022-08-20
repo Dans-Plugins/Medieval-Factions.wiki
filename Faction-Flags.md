@@ -36,3 +36,4 @@ neutral | When enabled, the faction is prevented from declaring war and protecte
 dynmapTerritoryColor | Color of claimed land on the Dynmap. |
 territoryAlertColor | Color of territory alert. |
 prefixColor | Color of faction chat prefix. | This faction flag is only available if the "playersChatWithPrefixes" config option is set to true.
+allowFriendlyFire | When enabled, friendly fire is allowed |
