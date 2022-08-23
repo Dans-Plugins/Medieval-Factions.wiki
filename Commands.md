@@ -19,7 +19,7 @@ Use `/mf create` to establish your new faction.
 > 
 > To promote a player to an officer of your faction, use the command: `/mf promote [player-name]`
 > 
-> To set your faction's main-base, use the command: `/mf sethome`
+> To set your faction's main base, use the command: `/mf sethome`
 > 
 > To teleport to your faction's main-base use the command: `/mf home`
 
@@ -77,14 +77,14 @@ Use `/mf create` to establish your new faction.
 Addons [Optional]
 
 **Vassals**
-The integration and establishment of subordinating factions is critical in growth.
+> The integration and establishment of subordinating factions are critical in growth.
 
 > To swear your loyalty to another faction or accept an offer, use the command: `/mf swearfealty`
 > 
 > To make an offer to vassalize a faction, use the command: `/mf vassalize [faction-name]`
 
 **Fiefs**
-Fiefs are sub-factions or divisions of a faction that members can create.
+>Fiefs are sub-factions or divisions of a faction that members can create.
 
 > To create a fief, use the command: `/fi create [fief-name]`
 > 
