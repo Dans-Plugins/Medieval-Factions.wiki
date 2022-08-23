@@ -4,29 +4,29 @@
 
 A new beginning- rise or fall, that's all up to you.
 
-Use `/mf create` to establish your new nation.
+Use `/mf create` to establish your new faction.
 
 **Nation Recruitment**
 > Power comes in number
 > 
 > To recruit others, you may invite them using: `/mf invite [player-name]`
-> Use `/mf join [nation-name]` to prompt the leader of a faction with an approval request or accept an invitation.
+> Use `/mf join [faction-name]` to prompt the leader of a faction with an approval request or accept an invitation.
 
 **Management**
-> To rename your nation, use the command: `/mf rename [new-name]`
+> To rename your faction, use the command: `/mf rename [new-name]`
 > 
-> To set your nation description, use the command: `/mf desc [description`
+> To set your faction description, use the command: `/mf desc [description`
 > 
-> To promote a player to an officer of your nation, use the command: `/mf promote [player-name]`
+> To promote a player to an officer of your faction, use the command: `/mf promote [player-name]`
 > 
-> To set your nation's main-base, use the command: `/mf sethome`
+> To set your faction's main-base, use the command: `/mf sethome`
 > 
-> To teleport to your nation's main-base use the command: `/mf home`
+> To teleport to your faction's main-base use the command: `/mf home`
 
 **Nation Laws**
-> Order is important to uphold the integrity of a nation and protect it from chaos.
+> Order is important to uphold the integrity of a faction and protect it from chaos.
 > 
-> To view the laws of your nation, use the command: `/mf laws`
+> To view the laws of your faction, use the command: `/mf laws`
 > 
 > To add a law, use the command: `/mf al [law description]`
 > 
@@ -35,7 +35,7 @@ Use `/mf create` to establish your new nation.
 > To remove a law, use the command: `/mf rl [law number] [new law description]`
 
 **Nation Territory**
-> Territory is an essential part of any nation, therefore it's crucial to have just enough to sustain your people.
+> Territory is an essential part of any faction, therefore it's crucial to have just enough to sustain your people.
 > 
 > In order to claim land, you must have the appropriate amount of power.
 > 
@@ -43,48 +43,48 @@ Use `/mf create` to establish your new nation.
 > 
 > To claim land for your faction, use the command: `/mf claim`
 > 
-> To remove your claim on a specific piece of land from your nation, use the command: `/mf unclaim`
+> To remove your claim on a specific piece of land from your faction, use the command: `/mf unclaim`
 > 
 > To enable auto-claiming [claims land that you walk on automatically], use the command: `/mf ac`
 > 
-> To remove your claim from all your nation's land, use the command: `/mf ua`
+> To remove your claim from all your faction's land, use the command: `/mf ua`
 > 
 > To view a text-based map of your claims, use the command: `/mf map`
 
 **Warfare**
 > Without war, one cannot achieve prosperity nor glory.
 > 
-> To view a list of nation/s that you are currently at war with, use the command: `/mf info`
+> To view a list of faction/s that you are currently at war with, use the command: `/mf info`
 > 
-> To declare war on a nation, use the command: `/mf dw [nation-name]`
+> To declare war on a faction, use the command: `/mf dw [faction-name]`
 > 
-> To offer white peace to a nation, use the command: `/mf mp`
+> To offer white peace to a faction, use the command: `/mf mp`
 > 
 > To conquer someone's land, use the command: `/mf claim` in their territory. 
-> P.S. [This is only possible if you are at war with the targeted nation and if they have more land than power.]
+> P.S. [This is only possible if you are at war with the targeted faction and if they have more land than power.]
 
 **Alliances**
 > Form strong bonds with other leaders and rise together under a united banner.
 > 
-> To view a list of nation/s that you are allied with, use the command: `/mf info`
+> To view a list of faction/s that you are allied with, use the command: `/mf info`
 > 
-> To request the formation of an alliance with another nation, use the command: `/mf ally [nation-name]`
+> To request the formation of an alliance with another faction, use the command: `/mf ally [faction-name]`
 > 
-> To break your ties with another nation, use the command: `/mf breakalliance [nation-name]`
+> To break your ties with another faction, use the command: `/mf breakalliance [faction-name]`
 > 
-> P.S. [Allies can't declare war on each other | Both nations must send an alliance request in order for the alliance to be formed.]
+> P.S. [Allies can't declare war on each other | Both factions must send an alliance request in order for the alliance to be formed.]
 
 Addons [Optional]
 
 **Vassals**
-The integration and establishment of subordinating nations is critical in growth.
+The integration and establishment of subordinating factions is critical in growth.
 
-> To swear your loyalty to another nation or accept an offer, use the command: `/mf swearfealty`
+> To swear your loyalty to another faction or accept an offer, use the command: `/mf swearfealty`
 > 
-> To make an offer to vassalize a nation, use the command: `/mf vassalize [nation-name]`
+> To make an offer to vassalize a faction, use the command: `/mf vassalize [faction-name]`
 
 **Fiefs**
-Fiefs are sub-nations or divisions of a nation that members can create.
+Fiefs are sub-factions or divisions of a faction that members can create.
 
 > To create a fief, use the command: `/fi create [fief-name]`
 > 
@@ -124,7 +124,7 @@ Fiefs are sub-nations or divisions of a nation that members can create.
 | /mf gate name | mf.gate | - | - |
 | /mf gate remove | mf.gate | - | Removes a gate |
 | /mf grantaccess | mf.grantaccess | Grant someone access to a locked block. |
-| /mf grantindependence | mf.grantindependence | - | Grant a vassal nation independence. |
+| /mf grantindependence | mf.grantindependence | - | Grant a vassal faction independence. |
 | /mf help | mf.help | /mf help # | Shows a list of useful commands. |
 | /mf home | mf.home | /mf home | Teleport to your faction home. |
 | /mf sethome | mf.sethome | /mf sethome | Set your faction's home. |
