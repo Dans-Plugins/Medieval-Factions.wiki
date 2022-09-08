@@ -172,7 +172,7 @@ Addons [Optional]
 | - | .power | /mf force power 'player' 'number' | Add power to a player. |
 | - | .removevassal | /mf force removevassal 'faction' 'vassal' | Remove a faction's vassal. |
 | - | .rename | /mf force rename 'faction' 'new name' | Rename a faction forcibly. |
-| - | .renouce | /mf force renounce (faction) | - |
+| - | .renounce | /mf force renounce (faction) | - |
 | - | .save | /mf force save | - |
 | - | .transfer | /mf force transfer 'faction' 'player' | Forcibly transfer a faction to another player. |
 | - | .unlock | /mf force unlock | Forcibly unlock a chest, door, or gate. |
