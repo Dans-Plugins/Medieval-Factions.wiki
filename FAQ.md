@@ -17,3 +17,6 @@ If you have dynmap installed, this should happen automatically.
 
 ## How do I remove a faction?
 This feature will be available in 5.1.0. In that version and onwards, you are able to remove a faction by typing /mf disband <faction>.
+
+## How do I conquer land from another faction?
+You can only conquer a faction's land if they have more chunks claimed than total power, so you need to decrease their power. A good way to do this is by killing their players.
