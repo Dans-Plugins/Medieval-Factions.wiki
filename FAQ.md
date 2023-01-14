@@ -20,3 +20,6 @@ This feature will be available in 5.1.0. In that version and onwards, you are ab
 
 ## How do I conquer land from another faction?
 You can only conquer a faction's land if they have more chunks claimed than total power, so you need to decrease their power. A good way to do this is by killing their players.
+
+## Why isn't the force command working?
+The force command was removed in MF 5, the functionality is now available in the normal command (with a specified faction)
