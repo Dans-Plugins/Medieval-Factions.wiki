@@ -17,7 +17,6 @@
 - [Faction Flags](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Faction-Flags)
 
 ## Project Planning
-- [Notes for Developers](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Developer-Notes)
 - [Known Bugs](https://github.com/DansPlugins/Medieval-Factions/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
 
 ## Experiencing a bug?
@@ -29,8 +28,9 @@ You can view the bStats page for the plugin [here](https://bstats.org/plugin/buk
 ## Expansions
 1) [Fiefs](https://github.com/dmccoystephenson/Fiefs)
 2) [Currencies](https://github.com/dmccoystephenson/Currencies)
+3) [FactionWarps](https://github.com/Kyrenic/FactionWarps
 
 ## Looking to create an add-on plugin?
 I recommend using [FactionsBridge](https://www.spigotmc.org/resources/factionsbridge.89716/) by [Retrix_Solutions](https://www.spigotmc.org/resources/authors/retrix_solutions.491191/). It would make your add-on plugin usable across a number of factions implementations.
 
-Alternatively, you can use the External API, the documentation for which can be found [here](https://github.com/dmccoystephenson/Medieval-Factions/wiki/External-API-Documentation).
+Alternatively, you can use the provided API.
