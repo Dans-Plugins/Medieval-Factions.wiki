@@ -4,7 +4,6 @@
 - [Tutorial Series](https://www.youtube.com/playlist?list=PL0O8i7YY-dG2jO9CN9vp5StOecPJ-biwA)
 
 ## Useful Links For Operators
-- [What is Medieval Factions?](https://github.com/DansPlugins/Medieval-Factions/wiki/What-is-this%3F)
 - [Features](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Features)
 - [Installation Info](https://github.com/dmccoystephenson/Medieval-Factions#installation)
 - [Config Options](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Config-Options)
