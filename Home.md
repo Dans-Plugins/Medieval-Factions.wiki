@@ -8,7 +8,6 @@
 - [Installation Info](https://github.com/dmccoystephenson/Medieval-Factions#installation)
 - [Config Options](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Config-Options)
 - [List of Placeholders](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Placeholders)
-- [Major Version Changes](https://github.com/dmccoystephenson/Medieval-Factions/wiki/Major-Version-Changes)
 - [Releases](https://github.com/dmccoystephenson/Medieval-Factions/releases)
 
 ## Useful Links for Players
