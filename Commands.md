@@ -103,7 +103,7 @@ Addons [Optional]
 | /mf removelaw | mf.removelaw | - | Remove a law from your faction. |
 | /mf autoclaim | mf.autoclaim |  | Attempt to ally with a faction. |
 | /mf breakalliance | mf.breakalliance |  | Break an alliance with a faction. |
-| /mfchat | mf.chat |  | Toggles faction chat. |
+| /mf chat | mf.chat |  | Toggles faction chat. |
 | /mf checkaccess | mf.checkaccess |  | Check who has access to a locked block. |
 | /mf checkclaim | mf.checkclaim |  | Check if land is claimed. |
 | /mf claim | mf.claim |  | Claim land for your faction. |
@@ -155,25 +155,4 @@ Addons [Optional]
 ### List of Admin Commands ###
 | Command  | Permission | Usage | Description |
 | ------------- | ------------- | ------------- | ------------- |
-| /mf version | mf.version | /mf version | Check plugin version.
 | /mf bypass | mf.bypass | /mf bypass | Toggles bypass faction protections. |
-| /mf config | mf.config | /mf config set (option) (value) | Set a config value. |
-| /mf config show | mf.config | /mf config show | Show config options and values. |
-| /mf resetpowerlevels | mf.resetpowerlevels | /mf resetpowerlevels <player> | Reset player power records and faction cumulative power levels. |
-| /mf force | mf.force.* (or instead of * use the specific subcommand) | /mf force | Force the plugin to perform certain actions. |
-| - | .bonuspower | /mf force bonuspower 'faction' 'number' | Add bonus power to a faction. |
-| - | .claim | /mf force claim 'faction name' | Claim a chunk for a faction. |
-| - | .create | /mf force create 'factionName' | Create a faction forcibly. |
-| - | .demote | /mf force demote (player) | Force demote a player. |
-| - | .join | /mf force join 'player' 'faction2' | Force a player to join a specific faction. |
-| - | .kick | /mf force kick (player) | Forcibly remove a player from their faction. |
-| - | .load | /mf force load | - |
-| - | .peace | /mf force peace 'faction1' 'faction2' | Make peace between to factions. |
-| - | .power | /mf force power 'player' 'number' | Add power to a player. |
-| - | .removevassal | /mf force removevassal 'faction' 'vassal' | Remove a faction's vassal. |
-| - | .rename | /mf force rename 'faction' 'new name' | Rename a faction forcibly. |
-| - | .renounce | /mf force renounce (faction) | - |
-| - | .save | /mf force save | - |
-| - | .transfer | /mf force transfer 'faction' 'player' | Forcibly transfer a faction to another player. |
-| - | .unlock | /mf force unlock | Forcibly unlock a chest, door, or gate. |
-
