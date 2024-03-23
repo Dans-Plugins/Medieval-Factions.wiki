@@ -1,0 +1,1 @@
+Please see https://github.com/Dans-Plugins/Medieval-Factions/blob/main/CONTRIBUTING.md
