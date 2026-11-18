@@ -1,4 +1,33 @@
-# Medieval Factions 5 FAQ
+# Medieval Factions FAQ
+
+## Medieval Factions 11 features
+These answers cover features added in 11.0.0. The full, maintained FAQ is in the repository: [FAQ.md](https://github.com/Dans-Plugins/Medieval-Factions/blob/main/FAQ.md).
+
+### Does a rivalry do anything? Do I need one before declaring war?
+A rivalry (`/f rival <faction>`) is for show only. It is listed under "Rivals" in `/f info` and both factions are told, but it does not change war, PvP, territory protection or power. You do **not** need a rivalry to declare war. A rivalry is one-sided, cannot be named against a mutual ally, and needs the same role permission as declaring war (`DECLARE_WAR`). `factions.minimumRivalryHours` sets how long a rivalry must last before `/f unrival` can end it. [More](https://github.com/Dans-Plugins/Medieval-Factions/blob/main/FAQ.md#rivalry)
+
+### Can players respawn at their faction home?
+Yes. Set `factions.respawnAtFactionHome: true`. Players who die respawn at their faction home. A bed or respawn anchor still takes priority, leaving the End is not affected, and players whose faction has no home respawn as usual. [More](https://github.com/Dans-Plugins/Medieval-Factions/blob/main/FAQ.md#faction-home-and-respawning)
+
+### Can dying be the only way to reach the faction home?
+Yes. Turn on `factions.respawnAtFactionHome`, then take away the `mf.home` permission in your permissions plugin (for example, negate it in LuckPerms). `/f home` is then refused, but the respawn does not check `mf.home`, so players still respawn at home. Use `mf.home` rather than the `GO_HOME` role permission, since each faction's owner controls its own role permissions. [More](https://github.com/Dans-Plugins/Medieval-Factions/blob/main/FAQ.md#can-dying-be-the-only-way-to-reach-the-faction-home)
+
+### Do locked areas replace block locks?
+No. Block locks (`/f lock`) protect single blocks and still work. Locked areas (`/f area`) protect a whole box of blocks: inside it, only the players and roles you list may place, break or use blocks. A player listed on a locked chest inside an area can still open that chest. [More](https://github.com/Dans-Plugins/Medieval-Factions/blob/main/FAQ.md#do-locked-areas-replace-block-locks)
+
+### How do I set up a locked area? Do the corners snap to chunks?
+Stand on one corner and run `/f area pos1`, then stand on the opposite corner and run `/f area pos2`, then `/f area create <name>`. Corners are the exact blocks you stand on and do not snap to chunk borders. Height counts: the area covers only the Y levels between the two corners, so include the floor and ceiling. Every chunk the area touches must be claimed by your faction. [More](https://github.com/Dans-Plugins/Medieval-Factions/blob/main/FAQ.md#do-area-corners-snap-to-chunk-boundaries)
+
+### Can different areas let in different roles? Can I have more than one?
+Yes to both. Each area has its own access list: `/f area add <area> <player>` or `/f area add <area> role <role>`, and `remove` the same way. A faction can have as many areas as it needs, each with its own name. Roles with the `MANAGE_LOCKED_AREAS` permission (by default, any role that can claim land) are never refused. [More](https://github.com/Dans-Plugins/Medieval-Factions/blob/main/FAQ.md#can-different-areas-let-in-different-roles)
+
+### How do I remove a locked area I no longer need?
+`/f area delete <name>`. `/f area list` shows every area with its corners and who has access. [More](https://github.com/Dans-Plugins/Medieval-Factions/blob/main/FAQ.md#how-do-i-remove-a-locked-area-i-no-longer-need)
+
+---
+
+## Older answers (Medieval Factions 5)
+Some answers below describe older versions. Check the [repository FAQ](https://github.com/Dans-Plugins/Medieval-Factions/blob/main/FAQ.md) and [Commands Reference](https://github.com/Dans-Plugins/Medieval-Factions/blob/main/COMMANDS.md) for current behaviour.
 
 ## How do I transfer ownership of my faction to another player?
 Use the 'role set' command to set their role to owner, then take away your owner role.
