@@ -12,6 +12,7 @@ Placeholders in MF 5:
 * %medievalfactions_faction_liege% - The name of the player's faction's liege
 * %medievalfactions_faction_population% - The number of members of the player's current faction
 * %medievalfactions_faction_rank% - The name of the player's current role in their faction
+* %medievalfactions_faction_role_prefix% (or %medievalfactions_faction_rank_prefix%) - The prefix of the player's current role, set with `/f role setprefix`, with colour codes translated. Empty if the role has no prefix or the player has no faction. Added in Medieval Factions 11.0.0
 * %medievalfactions_faction_player_power% - The player's individual power
 * %medievalfactions_faction_player_max_power% - The max power attainable by the player
 * %medievalfactions_faction_player_power_full% - The player's power, formatted as "power/maxpower"
@@ -21,5 +22,13 @@ Placeholders in MF 5:
 * %medievalfactions_player_location% - The player's current location, formatted as "x:y:z"
 * %medievalfactions_player_world% - The name of the world the player is currently in
 * %medievalfactions_faction_${FACTION}_enemy% - Whether ${FACTION} is an enemy of the player's current faction
-* %medievalfactions_faction_${FACTION}_ally - Whether ${FACTION} is an ally of the player's current faction
-* %medievalfactions_faction_flag_${FLAG} - The value of the flag ${FLAG}
+* %medievalfactions_faction_${FACTION}_ally% - Whether ${FACTION} is an ally of the player's current faction
+* %medievalfactions_faction_flag_${FLAG}% - The value of the flag ${FLAG}
+
+Relational placeholders (use the `rel_` form, e.g. `%rel_medievalfactions_faction_allies%`; they take two players and give `true` or `false`):
+* %rel_medievalfactions_faction_enemies% - Whether the two players' factions are at war
+* %rel_medievalfactions_faction_allies% - Whether the two players' factions are allied
+* %rel_medievalfactions_faction_vassal% - Whether the first player's faction is a vassal of the second player's faction
+* %rel_medievalfactions_faction_liege% - Whether the first player's faction is the liege of the second player's faction
+
+Example: after `/f role setprefix Knight &6[Knight]`, `%medievalfactions_faction_role_prefix%` gives a gold `[Knight]` for every member with the Knight role, so a chat format such as `%medievalfactions_faction_role_prefix% %player_name%` shows `[Knight] Steve`.
